@@ -4,11 +4,13 @@
   "description": "WorkSure marketplace REST API, Socket.io, and integrations",
   "type": "module",
   "main": "src/server.js",
-  "scripts": {
-    "dev": "nodemon src/server.js",
-    "start": "node src/server.js",
-    "seed": "node scripts/seed.js"
-  },
+  
+"scripts": {
+  "dev": "nodemon src/server.js",
+  "start": "node src/server.js",
+  "seed": "node scripts/seed.js"
+},
+
   "keywords": [
     "worksure",
     "express",
